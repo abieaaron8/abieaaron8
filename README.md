@@ -1,6 +1,6 @@
 # Abie Aaron
 
-<p align="center">
+<p>
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Python+Developer;Building+AI+Applications" />
 </p>
 
