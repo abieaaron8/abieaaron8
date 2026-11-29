@@ -21,11 +21,11 @@ class Abie:
 
 ### Tech Stack
 
-<p align="center">
+<p>
 <img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,fastapi,git,docker,linux,postgres,vscode&perline=12" />
 </p>
 
-<div align="center">
+<div>
 
 *"I can do all things through Christ who strengthens me."*
 
