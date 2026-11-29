@@ -13,16 +13,8 @@ class Abie:
     role = "Python Developer"
     goal = "Agentic AI Engineer"
 
-    currently_building = [
-        "AI Applications",
-        "Automation",
-        "Developer Tools"
-    ]
-
     interests = [
         "Agentic AI",
-        "Backend Systems",
-        "Open Source",
         "Machine Learning"
     ]
 ```
