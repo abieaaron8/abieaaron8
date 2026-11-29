@@ -3,27 +3,40 @@
 ```python
 class Abie:
     role = "Python Developer"
-    focus = "Agentic AI Engineering"
+    goal = "Agentic AI Engineer"
+
+    tech_stack = [
+        "Python",
+        "Java",
+        "C",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "FastAPI",
+        "Git",
+        "Docker",
+        "Linux",
+        "PostgreSQL"
+    ]
 
     currently_building = [
         "AI Applications",
         "Automation",
         "Developer Tools"
     ]
-
-  "Pray, Build. Learn. Repeat."
 ```
 
 Building intelligent systems one commit at a time.
 
 ---
 
-### Tech
+### Tech Stack
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,fastapi,git,docker,linux,postgres,vscode" />
+<img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,fastapi,git,docker,linux,postgres,vscode" />
 </p>
 
 ---
 
-> aspiring agentic ai engineer.
+> **"I can do all things through Christ who strengthens me."**  
+> **— Philippians 4:13**
