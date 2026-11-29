@@ -5,20 +5,6 @@ class Abie:
     role = "Python Developer"
     goal = "Agentic AI Engineer"
 
-    tech_stack = [
-        "Python",
-        "Java",
-        "C",
-        "HTML",
-        "CSS",
-        "JavaScript",
-        "FastAPI",
-        "Git",
-        "Docker",
-        "Linux",
-        "PostgreSQL"
-    ]
-
     currently_building = [
         "AI Applications",
         "Automation",
