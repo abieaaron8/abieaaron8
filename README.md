@@ -11,7 +11,7 @@ class Abie:
         "Developer Tools"
     ]
 
-    philosophy = "Build. Learn. Repeat."
+  "Pray, Build. Learn. Repeat."
 ```
 
 Building intelligent systems one commit at a time.
