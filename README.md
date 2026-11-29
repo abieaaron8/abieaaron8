@@ -1,16 +1,29 @@
-## Hi there 👋
+# Abie Aaron
 
-<!--
-**abieaaron8/abieaaron8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```python
+class Abie:
+    role = "Python Developer"
+    focus = "Agentic AI Engineering"
 
-Here are some ideas to get you started:
+    currently_building = [
+        "AI Applications",
+        "Automation",
+        "Developer Tools"
+    ]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    philosophy = "Build. Learn. Repeat."
+```
+
+Building intelligent systems one commit at a time.
+
+---
+
+### Tech
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,fastapi,git,docker,linux,postgres,vscode" />
+</p>
+
+---
+
+> aspiring agentic ai engineer.
