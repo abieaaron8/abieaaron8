@@ -1,0 +1,158 @@
+{
+  "profile": {
+    "username": "abieaaron8",
+    "headerName": "ABIE",
+    "fullName": "Abie Aaron",
+    "role": "Computer Science Engineering Student specializing in Artificial Intelligence & Machine Learning",
+    "subtitle": "Engineering AI systems, full-stack applications and developer tools.",
+    "location": "India",
+    "avatar": "profile/avatar.jpg"
+  },
+  "about": {
+    "ref": "HEAD -> main",
+    "commits": [
+      {
+        "message": "feat: building FocusFlow university platform",
+        "type": "feat",
+        "isHead": true
+      },
+      {
+        "message": "feat: developing real-time Indic translation",
+        "type": "feat"
+      },
+      {
+        "message": "refactor: improving AI application architecture",
+        "type": "refactor"
+      },
+      {
+        "message": "docs: learning Linux and backend engineering",
+        "type": "docs"
+      }
+    ]
+  },
+  "stack": [
+    { "name": "Python", "icon": "siPython" },
+    { "name": "C", "icon": "siC" },
+    { "name": "Java", "icon": "siOpenjdk" },
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "Tailwind CSS", "icon": "siTailwindcss" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "PostgreSQL", "icon": "siPostgresql" },
+    { "name": "FastAPI", "icon": "siFastapi" },
+    { "name": "Docker", "icon": "siDocker" },
+    { "name": "Git", "icon": "siGit" },
+    { "name": "Linux", "icon": "siLinux" }
+  ],
+  "projects": [
+    {
+      "id": "indietranslate",
+      "name": "IndieTranslate",
+      "url": "https://github.com/abieaaron8/IndieTranslate",
+      "description": "Real-time Indic language translator built for hackathons using AI speech models.",
+      "language": "Python",
+      "tags": ["AI", "Translation", "FastAPI"],
+      "glyph": "wave"
+    },
+    {
+      "id": "lilium",
+      "name": "Lilium",
+      "url": "https://github.com/abieaaron8/Lilium",
+      "description": "Interactive hand-tracking flower experience using MediaPipe and HTML Canvas.",
+      "language": "TypeScript",
+      "tags": ["MediaPipe", "Canvas", "Creative Coding"],
+      "glyph": "flower"
+    },
+    {
+      "id": "focusflow",
+      "name": "FocusFlow",
+      "url": "https://github.com/abieaaron8/FocusFlow",
+      "description": "Modern student and faculty management platform inspired by enterprise university systems.",
+      "language": "TypeScript",
+      "tags": ["MERN", "Education", "Dashboard"],
+      "glyph": "grid"
+    }
+  ],
+  "links": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "@abieaaron8",
+      "url": "https://github.com/abieaaron8",
+      "icon": "siGithub"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "handle": "@abiee.aaron",
+      "url": "https://www.instagram.com/abiee.aaron/",
+      "icon": "siInstagram"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "abie-aaron",
+      "url": "https://www.linkedin.com/in/abie-aaron-020078379/",
+      "icon": "customLinkedin"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "abieaaron2006@gmail.com",
+      "url": "mailto:abieaaron2006@gmail.com",
+      "icon": "siGmail"
+    }
+  ],
+  "footer": {
+    "commands": [
+      "$ git add .",
+      "$ git commit -m \"Update profile\"",
+      "$ git push origin main"
+    ],
+    "status": "Everything up-to-date"
+  },
+  "animation": {
+    "durationSeconds": 12
+  },
+  "themes": {
+    "dark": {
+      "bg": "#0B1120",
+      "surface": "#0F172A",
+      "surfaceSubtle": "#111C33",
+      "border": "#1E293B",
+      "borderStrong": "#334155",
+      "primary": "#F8FAFC",
+      "secondary": "#94A3B8",
+      "muted": "#64748B",
+      "accent": "#60A5FA",
+      "squares": ["#172554", "#1E3A8A", "#2563EB", "#3B82F6", "#60A5FA"],
+      "avatarShades": ["#0F172A", "#172554", "#1E3A8A", "#1D4ED8", "#2563EB", "#3B82F6", "#60A5FA"],
+      "badgeBg": "#172554",
+      "badgeBorder": "#2563EB",
+      "badgeText": "#93C5FD",
+      "chipBg": "#111C33",
+      "chipBorder": "#1E293B",
+      "glow": "#93C5FD",
+      "success": "#60A5FA"
+    },
+    "light": {
+      "bg": "#F8FAFC",
+      "surface": "#FFFFFF",
+      "surfaceSubtle": "#F1F5F9",
+      "border": "#CBD5E1",
+      "borderStrong": "#94A3B8",
+      "primary": "#0F172A",
+      "secondary": "#475569",
+      "muted": "#64748B",
+      "accent": "#2563EB",
+      "squares": ["#E2E8F0", "#BFDBFE", "#93C5FD", "#60A5FA", "#3B82F6"],
+      "avatarShades": ["#E2E8F0", "#1E3A8A", "#1D4ED8", "#2563EB", "#3B82F6", "#60A5FA", "#93C5FD"],
+      "badgeBg": "#EFF6FF",
+      "badgeBorder": "#93C5FD",
+      "badgeText": "#1D4ED8",
+      "chipBg": "#F1F5F9",
+      "chipBorder": "#CBD5E1",
+      "glow": "#2563EB",
+      "success": "#2563EB"
+    }
+  }
+}

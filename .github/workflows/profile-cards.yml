@@ -1,0 +1,67 @@
+name: Update Profile Cards
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - "profile/config.json"
+      - "profile/fetch.mjs"
+      - "profile/render.mjs"
+      - "profile/validate.mjs"
+      - "profile/avatar.*"
+      - "profile/fonts/**"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/profile-cards.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards
+  cancel-in-progress: true
+
+jobs:
+  build-cards:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch GitHub GraphQL data
+        env:
+          # Add a GH_PROFILE_TOKEN secret (read:user, repo) to include private contributions.
+          # Falls back to the built-in GITHUB_TOKEN for public profile data.
+          GITHUB_TOKEN: ${{ secrets.GH_PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: node profile/fetch.mjs
+
+      - name: Render SVG profile cards
+        run: node profile/render.mjs
+
+      - name: Validate SVG files
+        run: node profile/validate.mjs
+
+      - name: Commit updated cards
+        run: |
+          if git diff --quiet -- profile/data/github.json profile/cards/; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/data/github.json profile/cards/
+          git commit -m "chore: update animated profile cards"
+          git push

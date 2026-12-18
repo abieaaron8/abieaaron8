@@ -1,0 +1,21 @@
+{
+  "name": "abieaaron8-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Animated contribution-square SVG profile cards for @abieaaron8",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs",
+    "validate": "node profile/validate.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "sharp": "^0.34.0",
+    "simple-icons": "^14.0.0",
+    "subset-font": "^2.5.0"
+  }
+}

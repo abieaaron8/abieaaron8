@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>abieaaron8 — Profile Cards Preview</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ui-bg: #050914;
+      --ui-panel: #0f172a;
+      --ui-border: #1e293b;
+      --ui-text: #f8fafc;
+      --ui-muted: #94a3b8;
+      --ui-accent: #60a5fa;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: var(--ui-bg);
+      color: var(--ui-text);
+      line-height: 1.5;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 24px;
+      background: rgba(5, 9, 20, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--ui-border);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-mark {
+      display: grid;
+      grid-template-columns: repeat(2, 6px);
+      gap: 2px;
+    }
+
+    .brand-mark span {
+      width: 6px;
+      height: 6px;
+      border-radius: 1.5px;
+      background: #3b82f6;
+    }
+
+    .brand-mark span:nth-child(2) { background: #60a5fa; }
+    .brand-mark span:nth-child(3) { background: #1e3a8a; }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      font-size: 12.5px;
+      color: var(--ui-muted);
+    }
+
+    .btn {
+      appearance: none;
+      border: 1px solid var(--ui-border);
+      background: var(--ui-panel);
+      color: var(--ui-text);
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+
+    .btn[aria-pressed="true"] {
+      border-color: var(--ui-accent);
+      color: #dbeafe;
+      background: #172554;
+    }
+
+    .wrap {
+      max-width: 1920px;
+      margin: 0 auto;
+      padding: 28px 24px 64px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+    }
+
+    @media (min-width: 1880px) {
+      .wrap.side-by-side {
+        grid-template-columns: repeat(2, 944px);
+        justify-content: center;
+      }
+    }
+
+    .theme-pane {
+      width: 100%;
+      max-width: 944px;
+      margin: 0 auto;
+      border-radius: 16px;
+      padding: 24px;
+      border: 1px solid var(--ui-border);
+    }
+
+    .theme-pane.dark {
+      background: #0d1117;
+      border-color: #30363d;
+      color: #f0f6fc;
+    }
+
+    .theme-pane.light {
+      background: #ffffff;
+      border-color: #d0d7de;
+      color: #1f2328;
+    }
+
+    .pane-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid currentColor;
+      opacity: 0.72;
+    }
+
+    /* Exact GitHub README desktop content width (~896px) */
+    .readme {
+      width: 100%;
+      max-width: 896px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .readme img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .readme a {
+      display: block;
+      text-decoration: none;
+    }
+
+    .links-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .section-tight {
+      margin-top: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <span>abieaaron8 — Profile Cards Preview (GitHub README width: 896px)</span>
+    </div>
+    <div class="controls">
+      <button class="btn" id="btn-both" aria-pressed="true">Both themes</button>
+      <button class="btn" id="btn-dark" aria-pressed="false">Dark only</button>
+      <button class="btn" id="btn-light" aria-pressed="false">Light only</button>
+    </div>
+  </header>
+
+  <main class="wrap side-by-side" id="preview-grid">
+    <!-- DARK THEME -->
+    <section class="theme-pane dark" id="pane-dark" aria-label="Dark theme preview">
+      <div class="pane-header">
+        <span>GitHub Dark (#0D1117) · card #0B1120</span>
+        <span>896px</span>
+      </div>
+      <div class="readme">
+        <img alt="Header (dark)" src="./profile/cards/header-dark.svg" />
+        <img alt="About (dark)" src="./profile/cards/about-dark.svg" />
+        <img alt="Tech stack (dark)" src="./profile/cards/stack-dark.svg" />
+        <img alt="Stats (dark)" src="./profile/cards/stats-dark.svg" />
+        <img alt="Languages (dark)" src="./profile/cards/languages-dark.svg" />
+        <img alt="Streak (dark)" src="./profile/cards/streak-dark.svg" />
+        <div class="section-tight">
+          <img alt="Featured projects" src="./profile/cards/projects-header-dark.svg" />
+          <a href="https://github.com/abieaaron8/IndieTranslate"><img alt="IndieTranslate" src="./profile/cards/project-indietranslate-dark.svg" /></a>
+          <a href="https://github.com/abieaaron8/Lilium"><img alt="Lilium" src="./profile/cards/project-lilium-dark.svg" /></a>
+          <a href="https://github.com/abieaaron8/FocusFlow"><img alt="FocusFlow" src="./profile/cards/project-focusflow-dark.svg" /></a>
+        </div>
+        <div class="section-tight">
+          <img alt="Links" src="./profile/cards/links-header-dark.svg" />
+          <div class="links-grid">
+            <a href="https://github.com/abieaaron8"><img alt="GitHub" src="./profile/cards/link-github-dark.svg" /></a>
+            <a href="https://www.instagram.com/abiee.aaron/"><img alt="Instagram" src="./profile/cards/link-instagram-dark.svg" /></a>
+            <a href="https://www.linkedin.com/in/abie-aaron-020078379/"><img alt="LinkedIn" src="./profile/cards/link-linkedin-dark.svg" /></a>
+            <a href="mailto:abieaaron2006@gmail.com"><img alt="Email" src="./profile/cards/link-email-dark.svg" /></a>
+          </div>
+        </div>
+        <img alt="Footer (dark)" src="./profile/cards/footer-dark.svg" />
+      </div>
+    </section>
+
+    <!-- LIGHT THEME -->
+    <section class="theme-pane light" id="pane-light" aria-label="Light theme preview">
+      <div class="pane-header">
+        <span>GitHub Light (#FFFFFF) · card #F8FAFC</span>
+        <span>896px</span>
+      </div>
+      <div class="readme">
+        <img alt="Header (light)" src="./profile/cards/header-light.svg" />
+        <img alt="About (light)" src="./profile/cards/about-light.svg" />
+        <img alt="Tech stack (light)" src="./profile/cards/stack-light.svg" />
+        <img alt="Stats (light)" src="./profile/cards/stats-light.svg" />
+        <img alt="Languages (light)" src="./profile/cards/languages-light.svg" />
+        <img alt="Streak (light)" src="./profile/cards/streak-light.svg" />
+        <div class="section-tight">
+          <img alt="Featured projects" src="./profile/cards/projects-header-light.svg" />
+          <a href="https://github.com/abieaaron8/IndieTranslate"><img alt="IndieTranslate" src="./profile/cards/project-indietranslate-light.svg" /></a>
+          <a href="https://github.com/abieaaron8/Lilium"><img alt="Lilium" src="./profile/cards/project-lilium-light.svg" /></a>
+          <a href="https://github.com/abieaaron8/FocusFlow"><img alt="FocusFlow" src="./profile/cards/project-focusflow-light.svg" /></a>
+        </div>
+        <div class="section-tight">
+          <img alt="Links" src="./profile/cards/links-header-light.svg" />
+          <div class="links-grid">
+            <a href="https://github.com/abieaaron8"><img alt="GitHub" src="./profile/cards/link-github-light.svg" /></a>
+            <a href="https://www.instagram.com/abiee.aaron/"><img alt="Instagram" src="./profile/cards/link-instagram-light.svg" /></a>
+            <a href="https://www.linkedin.com/in/abie-aaron-020078379/"><img alt="LinkedIn" src="./profile/cards/link-linkedin-light.svg" /></a>
+            <a href="mailto:abieaaron2006@gmail.com"><img alt="Email" src="./profile/cards/link-email-light.svg" /></a>
+          </div>
+        </div>
+        <img alt="Footer (light)" src="./profile/cards/footer-light.svg" />
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const grid = document.getElementById('preview-grid');
+    const paneDark = document.getElementById('pane-dark');
+    const paneLight = document.getElementById('pane-light');
+    const buttons = {
+      both: document.getElementById('btn-both'),
+      dark: document.getElementById('btn-dark'),
+      light: document.getElementById('btn-light')
+    };
+
+    function setMode(mode) {
+      for (const [k, btn] of Object.entries(buttons)) {
+        btn.setAttribute('aria-pressed', String(k === mode));
+      }
+      paneDark.classList.toggle('hidden', mode === 'light');
+      paneLight.classList.toggle('hidden', mode === 'dark');
+      grid.classList.toggle('side-by-side', mode === 'both');
+    }
+
+    buttons.both.addEventListener('click', () => setMode('both'));
+    buttons.dark.addEventListener('click', () => setMode('dark'));
+    buttons.light.addEventListener('click', () => setMode('light'));
+  </script>
+</body>
+</html>
